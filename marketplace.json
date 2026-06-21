@@ -1,0 +1,9 @@
+﻿{
+    "name":  "codex-plugins",
+    "interface":  {
+                      "displayName":  "My Plugins"
+                  },
+    "plugins":  [
+
+                ]
+}
